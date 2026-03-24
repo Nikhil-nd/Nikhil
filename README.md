@@ -44,5 +44,7 @@
 * GitHub: https://github.com/Nikhil-nd
 
 ---
+<img src="https://cdn.simpleicons.org/github/white" height="40"/>
+<img src="https://cdn.simpleicons.org/docker" height="40"/>
 
 > “Consistency > Intensity”
